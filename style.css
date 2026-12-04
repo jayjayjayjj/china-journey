@@ -1,7 +1,7 @@
 body {
   text-align: center;
-  font-size: 17px;
-  font-family: Typokar;
+  font-size: 19px;
+  font-family: "Mehraban Arabic TRIAL";
   background-image: url('bg8.jpeg');
   background-repeat: no-repeat;
   background-size: cover;
@@ -16,7 +16,6 @@ body {
 
 h1 {
   color: #f0d69b;
-  font-family: Typokar;
 }
 
 .home-page h1 {
