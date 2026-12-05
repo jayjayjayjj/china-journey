@@ -36,7 +36,6 @@ hr {
 
 a {
   color: white;
-  text-decoration: none;
   display: inline-block;
   padding: 5px;
 }
@@ -140,7 +139,6 @@ footer {
   width: 800px;
   margin: 30px auto;
   padding: 20px;
-  line-height: 2;
 }
 
 .home-page .survey-intro h2 {
